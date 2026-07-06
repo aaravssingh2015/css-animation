@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ <style>
+        body{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        button{
+            width:460px;
+            height:280px;
+            font-size:60px;
+            font-width:bold;
+            color:white;
+            border:none;
+            cursor:pointer;
+            background:gray; 
+        }
+        </style>
+</head>
+   
+<body>
+
+    <button onclick="changecolor()">Click me</button>
+
+    <script>
+        function changecolor(){
+            document.querySelector("button").style.backgroundColor= "tomato";
+        }
+</script>
+
+</body>
+</html>
